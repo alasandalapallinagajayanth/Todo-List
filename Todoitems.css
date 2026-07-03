@@ -1,0 +1,31 @@
+.todoitems {
+  display: flex;
+  justify-content: space-between; /* space between left group and cross icon */
+  align-items: center;
+  padding: 12px 0;
+}
+
+.todoitems-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between circle/tick and text */
+}
+
+.todoitems-container img {
+  width: 24px;
+  height: 24px;
+}
+
+.todoitem-text {
+  color: #404040;
+  font-size: 20px;
+}
+
+.todoitems-crossicon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+.line-through{
+    text-decoration:line-through solid #adadad 3px;
+}
